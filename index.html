@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hans Dansou — Rédacteur Web & Copywriter</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Syne:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0a;--s:#111;--s2:#181818;--bd:rgba(255,255,255,.1);--w:#fff;--mu:#888;--pad:clamp(20px,5vw,60px)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Syne',sans-serif;background:var(--bg);color:var(--w);overflow-x:hidden;width:100%}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:16px var(--pad);display:flex;justify-content:space-between;align-items:center;background:rgba(10,10,10,.96);backdrop-filter:blur(16px);border-bottom:1px solid var(--bd)}
+.nb{font-family:'Cormorant Garamond',serif;font-size:clamp(17px,4vw,22px);font-weight:600;color:var(--w);text-decoration:none}
+.nl{display:flex;gap:clamp(12px,3vw,32px);list-style:none}
+.nl a{font-size:clamp(9px,1.8vw,11px);font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--mu);text-decoration:none;white-space:nowrap;transition:color .2s}
+.nl a:hover{color:var(--w)}
+.hero{min-height:100svh;padding-top:60px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.hl{padding:clamp(40px,8vw,100px) var(--pad) clamp(36px,6vw,60px);display:flex;flex-direction:column;justify-content:center}
+.ey{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+.el{width:28px;height:1px;background:var(--w);flex-shrink:0}
+.et{font-size:clamp(9px,2vw,11px);letter-spacing:.18em;text-transform:uppercase;color:var(--mu);font-weight:500}
+h1{font-family:'Cormorant Garamond',serif;font-size:clamp(52px,13vw,96px);font-weight:300;line-height:1;letter-spacing:-.02em;margin-bottom:10px;color:var(--w)}
+h1 em{font-style:italic;color:rgba(255,255,255,.45)}
+.nb2{font-weight:600;display:block}
+.hr2{font-size:clamp(10px,2.2vw,12px);letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin-bottom:24px;font-weight:500;line-height:1.7}
+.hd{font-family:'Cormorant Garamond',serif;font-size:clamp(16px,3.5vw,21px);line-height:1.7;color:rgba(255,255,255,.5);font-style:italic;max-width:500px;margin-bottom:36px}
+.hc{display:flex;gap:10px;flex-wrap:wrap}
+.bp{background:var(--w);color:var(--bg);padding:clamp(11px,2vw,14px) clamp(22px,4vw,36px);border:none;font-family:'Syne',sans-serif;font-size:clamp(10px,2vw,12px);font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;display:inline-block;white-space:nowrap;transition:background .25s,color .25s}
+.bp:hover{background:var(--mu);color:var(--w)}
+.bg{background:transparent;color:var(--w);padding:clamp(11px,2vw,14px) clamp(22px,4vw,36px);border:1px solid rgba(255,255,255,.3);font-family:'Syne',sans-serif;font-size:clamp(10px,2vw,12px);font-weight:500;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;display:inline-block;white-space:nowrap;transition:border-color .25s,background .25s}
+.bg:hover{border-color:var(--w);background:rgba(255,255,255,.06)}
+.hr{background:var(--s);border-top:1px solid var(--bd);padding:clamp(36px,8vw,60px) var(--pad);position:relative;overflow:hidden}
+.hr::before{content:'"';position:absolute;top:-30px;left:clamp(10px,3vw,20px);font-family:'Cormorant Garamond',serif;font-size:clamp(120px,25vw,240px);color:rgba(255,255,255,.03);line-height:1;font-weight:600;pointer-events:none}
+.hq{font-family:'Cormorant Garamond',serif;font-size:clamp(17px,3.5vw,24px);font-style:italic;color:rgba(255,255,255,.65);line-height:1.6;margin-bottom:28px;position:relative;z-index:1;font-weight:300;border-left:1px solid rgba(255,255,255,.2);padding-left:20px}
+.hs{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--bd);position:relative;z-index:1}
+.st{background:var(--s);padding:clamp(14px,3vw,20px) clamp(12px,3vw,16px)}
+.sn{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,5vw,34px);font-weight:600;color:var(--w);line-height:1;margin-bottom:4px}
+.sl{font-size:clamp(8px,1.8vw,10px);color:var(--mu);letter-spacing:.07em;text-transform:uppercase;line-height:1.3}
+section{padding:clamp(52px,10vw,120px) var(--pad)}
+.sh{margin-bottom:clamp(36px,7vw,72px)}
+.sn2{font-size:clamp(9px,1.8vw,11px);letter-spacing:.18em;text-transform:uppercase;color:var(--mu);font-weight:500;display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.sn2::after{content:'';width:36px;height:1px;background:var(--mu);flex-shrink:0}
+h2{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,7vw,56px);font-weight:300;line-height:1.1;color:var(--w)}
+h2 em{font-style:italic;color:rgba(255,255,255,.35)}
+.works{background:var(--bg)}
+.wg{display:flex;flex-direction:column;gap:1px;background:var(--bd)}
+.ac{background:var(--s);overflow:hidden;transition:background .3s}
+.ac:hover{background:var(--s2)}
+.ac.ft{display:grid;grid-template-columns:1fr}
+.ab{padding:clamp(28px,5vw,52px) clamp(20px,5vw,44px)}
+.acat{font-size:clamp(9px,1.8vw,10px);letter-spacing:.18em;text-transform:uppercase;color:var(--mu);font-weight:500;margin-bottom:10px}
+.at{font-family:'Cormorant Garamond',serif;font-size:clamp(20px,4.5vw,32px);font-weight:600;color:var(--w);line-height:1.2;margin-bottom:16px}
+.ae{font-size:clamp(13px,2.5vw,15px);line-height:1.8;color:rgba(255,255,255,.48);margin-bottom:22px}
+.ae p{margin-bottom:12px}
+.ae p:last-child{margin-bottom:0}
+.ae h3{font-family:'Cormorant Garamond',serif;font-size:clamp(15px,3vw,19px);font-weight:600;color:rgba(255,255,255,.7);margin:18px 0 8px}
+.atg{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:24px}
+.atag{font-size:clamp(9px,1.8vw,10px);letter-spacing:.07em;padding:4px 11px;border:1px solid var(--bd);color:var(--mu);text-transform:uppercase}
+.rm{display:inline-flex;align-items:center;gap:10px;color:var(--w);text-decoration:none;font-size:clamp(10px,2vw,12px);font-weight:500;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid rgba(255,255,255,.2);padding-bottom:4px;transition:border-color .25s,gap .25s}
+.rm:hover{border-color:var(--w);gap:16px}
+.rm::after{content:'→'}
+.am{background:#050505;border-left:1px solid var(--bd);padding:clamp(20px,4vw,36px);display:flex;flex-direction:column;justify-content:center}
+.mb2{display:flex;align-items:center;gap:6px;margin-bottom:18px}
+.md{width:8px;height:8px;border-radius:50%;background:#2a2a2a}
+.mu2{flex:1;background:rgba(255,255,255,.04);border-radius:3px;padding:4px 10px;font-size:10px;color:var(--mu)}
+.mh1{font-family:'Cormorant Garamond',serif;font-size:clamp(14px,3vw,19px);color:rgba(255,255,255,.75);font-weight:600;line-height:1.3;margin-bottom:10px;word-break:break-word}
+.mm{font-size:10px;color:var(--mu);margin-bottom:12px}
+.mt{font-size:clamp(11px,2vw,12px);color:rgba(255,255,255,.3);line-height:1.65;margin-bottom:10px}
+.mh2{font-size:clamp(11px,2vw,13px);color:rgba(255,255,255,.55);font-weight:600;margin-bottom:7px}
+.mbadge{display:inline-flex;align-items:center;gap:5px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);padding:4px 10px;border-radius:2px;font-size:10px;color:rgba(255,255,255,.35);font-weight:500;margin-top:10px}
+.wtc{display:grid;grid-template-columns:1fr;gap:1px;background:var(--bd)}
+.exp{background:var(--s);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd)}
+.eg{display:grid;grid-template-columns:1fr;gap:1px;background:var(--bd)}
+.ec{background:var(--s);padding:clamp(24px,5vw,44px) clamp(20px,5vw,36px);transition:background .3s;position:relative;overflow:hidden}
+.ec::after{content:'';position:absolute;bottom:0;left:0;width:0;height:1px;background:var(--w);transition:width .4s}
+.ec:hover{background:var(--s2)}
+.ec:hover::after{width:100%}
+.ei{width:40px;height:40px;border:1px solid var(--bd);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;margin-bottom:20px}
+.etit{font-family:'Cormorant Garamond',serif;font-size:clamp(19px,4vw,24px);font-weight:600;color:var(--w);margin-bottom:12px;line-height:1.2}
+.edesc{font-size:clamp(13px,2.5vw,14px);line-height:1.75;color:rgba(255,255,255,.42)}
+.stags{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.stag{font-size:clamp(9px,1.8vw,10px);letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;background:rgba(255,255,255,.04);border:1px solid var(--bd);color:rgba(255,255,255,.35)}
+.process{background:var(--bg)}
+.ps{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--bd)}
+.pst{background:var(--s);padding:clamp(24px,5vw,44px) clamp(18px,4vw,32px);position:relative;overflow:hidden;transition:background .3s}
+.pst:hover{background:var(--s2)}
+.pbn{font-family:'Cormorant Garamond',serif;font-size:clamp(44px,10vw,72px);font-weight:300;color:rgba(255,255,255,.04);line-height:1;position:absolute;top:10px;right:12px;pointer-events:none}
+.pic{width:38px;height:38px;border:1px solid var(--bd);display:flex;align-items:center;justify-content:center;font-size:17px;margin-bottom:18px;position:relative;z-index:1}
+.ptit{font-family:'Cormorant Garamond',serif;font-size:clamp(18px,3.5vw,22px);font-weight:600;color:var(--w);margin-bottom:10px;position:relative;z-index:1}
+.pdesc{font-size:clamp(12px,2.2vw,13px);line-height:1.7;color:rgba(255,255,255,.38);position:relative;z-index:1}
+.testi{background:var(--w);text-align:center;padding:clamp(52px,12vw,120px) var(--pad);position:relative;overflow:hidden}
+.testi::before{content:'❝';position:absolute;font-size:clamp(120px,28vw,250px);color:rgba(0,0,0,.06);top:-20px;left:50%;transform:translateX(-50%);font-family:'Cormorant Garamond',serif;line-height:1;pointer-events:none}
+.tt{font-family:'Cormorant Garamond',serif;font-size:clamp(18px,4.5vw,32px);font-style:italic;font-weight:300;color:var(--bg);max-width:800px;margin:0 auto 24px;line-height:1.55;position:relative;z-index:1}
+.ta{font-size:clamp(10px,2vw,12px);letter-spacing:.14em;text-transform:uppercase;color:#555;font-weight:500;position:relative;z-index:1}
+.contact{background:var(--s);border-top:1px solid var(--bd)}
+.ci{font-family:'Cormorant Garamond',serif;font-size:clamp(16px,3.5vw,20px);font-style:italic;color:rgba(255,255,255,.42);line-height:1.7;margin-bottom:28px;max-width:520px}
+.cms{display:flex;flex-direction:column;gap:10px;margin-bottom:40px}
+.cm{display:flex;align-items:center;gap:14px;padding:clamp(14px,3vw,18px) clamp(14px,3vw,20px);border:1px solid var(--bd);text-decoration:none;color:var(--w);background:var(--bg);transition:border-color .3s,background .3s}
+.cm:hover{border-color:rgba(255,255,255,.4);background:var(--s2)}
+.cmi{font-size:18px;flex-shrink:0}
+.cml{font-size:clamp(9px,1.8vw,10px);letter-spacing:.08em;text-transform:uppercase;color:var(--mu);display:block;margin-bottom:2px}
+.cmv{font-size:clamp(13px,2.8vw,14px);font-weight:500;word-break:break-all}
+.cf{display:flex;flex-direction:column;gap:13px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.fg{display:flex;flex-direction:column;gap:6px}
+.fl{font-size:clamp(9px,1.8vw,10px);letter-spacing:.12em;text-transform:uppercase;color:var(--mu);font-weight:500}
+.fi,.ft2{background:var(--bg);border:1px solid var(--bd);padding:clamp(11px,2.5vw,14px);font-family:'Syne',sans-serif;font-size:clamp(13px,2.5vw,14px);color:var(--w);outline:none;transition:border-color .2s;resize:none;width:100%}
+.fi::placeholder,.ft2::placeholder{color:rgba(255,255,255,.2)}
+.fi:focus,.ft2:focus{border-color:rgba(255,255,255,.4)}
+.ft2{height:100px}
+.fs{background:var(--w);color:var(--bg);border:none;padding:clamp(13px,2.5vw,15px) clamp(24px,5vw,36px);font-family:'Syne',sans-serif;font-size:clamp(10px,2vw,12px);font-weight:700;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;align-self:flex-start;transition:background .25s,color .25s}
+.fs:hover{background:var(--mu);color:var(--w)}
+footer{background:var(--bg);border-top:1px solid var(--bd);padding:clamp(28px,6vw,44px) var(--pad);display:flex;flex-direction:column;gap:16px}
+.ft{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+.fb{font-family:'Cormorant Garamond',serif;font-size:clamp(18px,4vw,22px);font-weight:600;color:var(--w)}
+.fl2{display:flex;gap:clamp(14px,4vw,28px);flex-wrap:wrap}
+.fl2 a{font-size:clamp(9px,1.8vw,11px);color:var(--mu);text-decoration:none;letter-spacing:.08em;text-transform:uppercase;transition:color .2s}
+.fl2 a:hover{color:var(--w)}
+.fc{font-size:clamp(10px,2vw,12px);color:rgba(255,255,255,.2);border-top:1px solid var(--bd);padding-top:16px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.anim{opacity:1}
+.anim.visible{animation:fadeUp .7s cubic-bezier(.16,1,.3,1) forwards}
+.anim-1.visible{animation-delay:.07s}
+.anim-2.visible{animation-delay:.14s}
+.anim-3.visible{animation-delay:.21s}
+.anim-4.visible{animation-delay:.28s}
+@media(min-width:700px){
+.hero{flex-direction:row}
+.hl{flex:1}
+.hr{flex:1;border-top:none;border-left:1px solid var(--bd);display:flex;flex-direction:column;justify-content:flex-end}
+.ac.ft{grid-template-columns:1fr 1fr}
+.wtc{grid-template-columns:1fr 1fr}
+.eg{grid-template-columns:repeat(3,1fr)}
+.ps{grid-template-columns:repeat(4,1fr)}
+}
+@media(min-width:900px){
+.cb{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#" class="nb">Hans Dansou</a>
+  <ul class="nl">
+    <li><a href="#articles">Articles</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#methode">Méthode</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hl">
+    <div class="ey"><div class="el"></div><span class="et">Rédacteur Web &amp; Copywriter</span></div>
+    <h1><span class="nb2">Hans</span><em>Dansou</em></h1>
+    <p class="hr2">Rédaction SEO · Copywriting · Marketing de contenu</p>
+    <p class="hd">Je transforme vos idées en contenus qui captivent, convainquent et convertissent. Des mots qui travaillent pour vous, 24h/24.</p>
+    <div class="hc">
+      <a href="#articles" class="bp">Lire mes articles</a>
+      <a href="#contact" class="bg">Travailler ensemble</a>
+    </div>
+  </div>
+  <div class="hr">
+    <p class="hq">"Un bon contenu ne se lit pas — il se ressent. Il guide le lecteur exactement là où vous voulez qu'il aille."</p>
+    <div class="hs">
+      <div class="st"><div class="sn">5</div><div class="sl">Articles publiés</div></div>
+      <div class="st"><div class="sn">SEO</div><div class="sl">Optimisé Google</div></div>
+      <div class="st"><div class="sn">100%</div><div class="sl">Contenu original</div></div>
+      <div class="st"><div class="sn">48h</div><div class="sl">Délai livraison</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="works" id="articles">
+  <div class="sh">
+    <div class="sn2 anim">01 — Articles</div>
+    <h2 class="anim anim-1">Mes <em>publications</em></h2>
+  </div>
+
+  <div class="wg">
+
+    <!-- Article featured : Emploi -->
+    <div class="ac ft anim">
+      <div class="ab">
+        <div class="acat">Emploi &amp; Carrière</div>
+        <div class="at">Six astuces pour maximiser vos chances de trouver un emploi</div>
+        <div class="ae">
+          <p>C'est par le travail que l'être humain accède à l'épanouissement sur de nombreux plans, notamment celui financier. Dans ce souci, on s'instruit, on se forme, on acquiert compétences et diplômes pour enfin trouver un emploi : tremplin vers l'indépendance financière.</p>
+          <h3>1. Rédiger son CV en mettant en avant les compétences</h3>
+          <p>Un CV attractif doit montrer votre intérêt pour l'entreprise puis mettre en avant vos compétences dès les premières lignes. Ce qui est recherché n'est plus uniquement le diplôme — c'est votre savoir-faire réel.</p>
+          <h3>2. Connaître en profondeur l'entreprise où on postule</h3>
+          <p>Se renseigner sur la mission de l'entreprise prouve votre engagement et fait toute la différence en entretien.</p>
+          <h3>3. Participer aux meetings et événements du domaine</h3>
+          <p>Vous y rencontrez des recruteurs et des personnes qui peuvent vous recommander ou vous proposer un poste.</p>
+        </div>
+        <div class="atg">
+          <span class="atag">Emploi</span><span class="atag">Carrière</span><span class="atag">CV</span><span class="atag">Entretien</span>
+        </div>
+        <a href="https://docs.google.com/document/d/1Ip4zXZh8HWzuMB82EXYT_otQLYuq3c9X/edit?usp=drivesdk&ouid=110707134420984633266&rtpof=true&sd=true" target="_blank" rel="noopener" class="rm">Lire l'article complet</a>
+      </div>
+      <div class="am">
+        <div class="mb2"><div class="md"></div><div class="md"></div><div class="md"></div><div class="mu2">blog-carriere.com · Article</div></div>
+        <div class="mh1">Six astuces pour maximiser vos chances de trouver un emploi</div>
+        <div class="mm">Emploi · 6 min de lecture</div>
+        <p class="mt">Découvrez les astuces efficaces que nous vous proposons pour vous permettre de trouver un emploi. Trouver un emploi demande stratégie et diverses techniques...</p>
+        <div class="mh2">1. Rédiger son CV en mettant les compétences en avant</div>
+        <p class="mt">Un CV réussi est celui qui fait ressortir votre savoir-faire dès les premières lignes...</p>
+        <div class="mh2">2. Connaître en profondeur l'entreprise et sa mission</div>
+        <div class="mbadge">✓ SEO optimisé · Structure H1/H2/H3</div>
+      </div>
+    </div>
+
+    <div class="wtc">
+
+      <!-- Article 2 : Marketing réseau -->
+      <div class="ac anim anim-1">
+        <div class="ab">
+          <div class="acat">Business &amp; Marketing</div>
+          <div class="at">Marketing de réseau : l'essentiel à savoir</div>
+          <div class="ae">
+            <p>On constate à notre époque la naissance d'une kyrielle d'entreprises dans plusieurs domaines. Ces entreprises n'hésitent pas à mettre en œuvre tous les moyens nécessaires pour vendre — au nombre desquels figure le marketing de réseau.</p>
+            <p>Le MLM consiste à faire vendre ses produits par des personnes indépendantes qui gagnent des commissions. Trois avantages principaux : l'expansion du marché, la réduction des coûts et le renforcement de la crédibilité des produits.</p>
+          </div>
+          <div class="atg"><span class="atag">MLM</span><span class="atag">Business</span><span class="atag">Marketing</span></div>
+          <a href="https://docs.google.com/document/d/19Hu9tE6MLjLnNehaDt6abzEVo67Ptkl2/edit?usp=drivesdk&ouid=110707134420984633266&rtpof=true&sd=true" target="_blank" rel="noopener" class="rm">Lire l'article complet</a>
+        </div>
+      </div>
+
+      <!-- Article 3 : Gaine -->
+      <div class="ac anim anim-2">
+        <div class="ab">
+          <div class="acat">Mode &amp; Beauté</div>
+          <div class="at">Gaine amincissante : l'idéal pour une silhouette rêvée</div>
+          <div class="ae">
+            <p>La gaine amincissante est un sous-vêtement conçu à l'aide de matériaux élastiques comme le coton, le nylon, l'élasthanne ou le latex. Elle permet d'affiner et de raffermir votre silhouette féminine dès que vous l'enfilez.</p>
+            <p>Quatre raisons d'adopter la gaine minceur : obtenir une silhouette fine, améliorer la santé musculaire du dos, regagner en confiance en soi et développer la motivation pour entretenir son corps.</p>
+          </div>
+          <div class="atg"><span class="atag">Mode</span><span class="atag">Silhouette</span><span class="atag">Bien-être</span></div>
+          <a href="https://docs.google.com/document/d/1uacdidKkBTAfk7UAuUsPEt8SEbHxjUHoZwRcd0c5MQE/edit?usp=drivesdk" target="_blank" rel="noopener" class="rm">Lire l'article complet</a>
+        </div>
+      </div>
+
+      <!-- Article 4 : Congélateur -->
+      <div class="ac anim anim-1">
+        <div class="ab">
+          <div class="acat">Électroménager · Mikem Technologie</div>
+          <div class="at">Achat d'un congélateur : les critères essentiels</div>
+          <div class="ae">
+            <p>L'importance des appareils électroménagers dans le quotidien de tous fait l'unanimité. Le souci reste d'acheter des congélateurs de qualité capables de satisfaire efficacement nos besoins de manière durable.</p>
+            <p>Avant tout achat, vérifiez : le système de froid (brassé ou ventilé No Frost), la classe énergétique (A à G), l'autonomie en cas de coupure, et le type de congélateur (coffre ou armoire) selon votre besoin.</p>
+          </div>
+          <div class="atg"><span class="atag">Électroménager</span><span class="atag">Congélateur</span><span class="atag">Guide d'achat</span></div>
+          <a href="https://docs.google.com/document/d/13n-Q3SRKiCrRDbrgEJpy6_EU6EyiM5U5y8cRRqqCxa4/edit?usp=drivesdk" target="_blank" rel="noopener" class="rm">Lire l'article complet</a>
+        </div>
+      </div>
+
+      <!-- Article 5 : Congélateur vs Réfrigérateur -->
+      <div class="ac anim anim-1">
+        <div class="ab">
+          <div class="acat">Électroménager · Guide d'achat</div>
+          <div class="at">Congélateur ou réfrigérateur : lequel choisir et pourquoi ?</div>
+          <div class="ae">
+            <p>Congélateur et réfrigérateur sont deux appareils du quotidien que l'on confond souvent, au point d'en acheter un sans vraiment savoir si c'est le bon. Pourtant, chacun répond à des besoins bien précis — et choisir le mauvais, c'est investir de l'argent pour un appareil qui ne vous apporte pas la solution dont vous avez besoin.</p>
+            <p>Dans cet article, nous allons clarifier les différences entre les deux et surtout vous aider à identifier lequel correspond réellement à votre situation.</p>
+          </div>
+          <div class="atg"><span class="atag">Électroménager</span><span class="atag">Congélateur</span><span class="atag">Réfrigérateur</span><span class="atag">Guide d'achat</span></div>
+          <a href="https://docs.google.com/document/d/1YvBOlFKHTP9hR9RnlyqV4b22NWroiWTe/edit?usp=drivesdk&ouid=110707134420984633266&rtpof=true&sd=true" target="_blank" rel="noopener" class="rm">Lire l'article complet</a>
+        </div>
+      </div>
+
+      <!-- Article 6 : Teint noir -->
+      <div class="ac anim anim-2">
+        <div class="ab">
+          <div class="acat">Beauté &amp; Lifestyle</div>
+          <div class="at">Cinq conseils pour entretenir naturellement son teint noir</div>
+          <div class="ae">
+            <p>L'entretien de son corps passe bien évidemment par celui de son teint. Les produits cosmétiques pour la peau noire ne sont pas toujours accessibles à tous. Voici cinq conseils naturels et efficaces.</p>
+            <p>S'hydrater quotidiennement, se protéger du soleil, utiliser des gommages naturels doux, éviter les produits éclaircissants et respecter une routine de soins régulière sont les clés d'un teint uniforme et éclatant.</p>
+          </div>
+          <div class="atg"><span class="atag">Beauté</span><span class="atag">Soin naturel</span><span class="atag">Teint</span></div>
+          <a href="https://docs.google.com/document/d/1isysbF1iBzlmrI5gXM6ZQVJPig_5ebPc9uaBRdJm9KU/edit?usp=drivesdk" target="_blank" rel="noopener" class="rm">Lire l'article complet</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="exp" id="expertise">
+  <div class="sh">
+    <div class="sn2 anim">02 — Expertise</div>
+    <h2 class="anim anim-1">Ce que je <em>maîtrise</em></h2>
+  </div>
+  <div class="eg">
+    <div class="ec anim anim-1">
+      <div class="ei">✍️</div>
+      <div class="etit">Rédaction web SEO</div>
+      <p class="edesc">Des articles optimisés pour Google qui interceptent le lecteur au bon moment. Structurés pour ranker et convertir.</p>
+      <div class="stags"><span class="stag">H1/H2/H3</span><span class="stag">Longue traîne</span><span class="stag">Méta-descriptions</span></div>
+    </div>
+    <div class="ec anim anim-2">
+      <div class="ei">🎯</div>
+      <div class="etit">Copywriting persuasif</div>
+      <p class="edesc">Des textes qui font agir. Pages de vente, fiches produits, emails — chaque mot déclenche le passage à l'action.</p>
+      <div class="stags"><span class="stag">AIDA</span><span class="stag">Storytelling</span><span class="stag">CTA optimisés</span></div>
+    </div>
+    <div class="ec anim anim-3">
+      <div class="ei">📊</div>
+      <div class="etit">Stratégie de contenu</div>
+      <p class="edesc">Tunnel de contenu, intention de recherche, calendrier éditorial — je pense votre contenu comme un système.</p>
+      <div class="stags"><span class="stag">Funnel</span><span class="stag">Persona</span><span class="stag">Intention de recherche</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="process" id="methode">
+  <div class="sh">
+    <div class="sn2 anim">03 — Méthode</div>
+    <h2 class="anim anim-1">Comment je <em>travaille</em></h2>
+  </div>
+  <div class="ps">
+    <div class="pst anim anim-1"><span class="pbn">01</span><div class="pic">🔍</div><div class="ptit">Analyse &amp; Brief</div><p class="pdesc">Je cerne votre cible, votre intention de recherche et vos objectifs. Pas un mot sans stratégie.</p></div>
+    <div class="pst anim anim-2"><span class="pbn">02</span><div class="pic">🗺️</div><div class="ptit">Architecture</div><p class="pdesc">Je construis la structure H1/H2/H3, le plan du contenu et le champ lexical SEO.</p></div>
+    <div class="pst anim anim-3"><span class="pbn">03</span><div class="pic">✍️</div><div class="ptit">Rédaction</div><p class="pdesc">J'écris un contenu fluide, 100% original. Chaque paragraphe a un rôle précis dans le parcours du lecteur.</p></div>
+    <div class="pst anim anim-4"><span class="pbn">04</span><div class="pic">🚀</div><div class="ptit">Livraison</div><p class="pdesc">Contenu livré sous 48h, prêt à publier. Méta-description, balises incluses. Révisions offertes.</p></div>
+  </div>
+</section>
+
+
+
+<section class="contact" id="contact">
+  <div class="sh">
+    <div class="sn2 anim">04 — Contact</div>
+    <h2 class="anim anim-1">Travaillons <em>ensemble</em></h2>
+  </div>
+  <div class="cb">
+    <div>
+      <p class="ci">Vous avez un projet de contenu ? Un blog à développer ? Une page de vente à optimiser ? Parlons-en — je réponds sous 24 heures.</p>
+      <div class="cms">
+        <a href="https://wa.me/2290199876543" class="cm"><span class="cmi">💬</span><div><span class="cml">WhatsApp</span><span class="cmv">+229 0199876543</span></div></a>
+        <a href="https://www.facebook.com/profile.php?id=61577403603558" target="_blank" rel="noopener" class="cm"><span class="cmi">📘</span><div><span class="cml">Facebook</span><span class="cmv">Hans Dansou</span></div></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="ft"><div class="fb">Hans Dansou</div><div class="fl2"><a href="#articles">Articles</a><a href="#expertise">Expertise</a><a href="#methode">Méthode</a><a href="#contact">Contact</a></div></div>
+  <div class="fc">© 2025 Hans Dansou · Rédacteur Web &amp; Copywriter · Bénin</div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+const obs=new IntersectionObserver((entries)=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}})},{threshold:0.08});
+document.querySelectorAll('.anim').forEach(el=>obs.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({be
